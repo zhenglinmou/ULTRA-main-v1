@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+venv/
+env/
+.venv/
+conda/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+wandb/
+runs/
+tensorboard/
+
+# Checkpoints / model weights
+*.pth
+*.pt
+*.ckpt
+*.bin
+*.safetensors
+checkpoints/
+ckpts/
+outputs/
+output/
+
+# Data
+data/
+datasets/
+raw_data/
+processed_data/
+
+# Cache
+.cache/
+*.tmp
+*.temp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
